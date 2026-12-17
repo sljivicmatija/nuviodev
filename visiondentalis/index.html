@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vision Dentalis — Stomatološka ordinacija · dr Magdalina Srdić</title>
+<meta name="description" content="Vision Dentalis — stomatološka ordinacija dr Magdalina Srdić — Ace Joksimovića 46B, 11030 Beograd. Ocena 5,0 na Google-u (52 recenzija). Zakazivanje: 064 562 9052.">
+<link rel="canonical" href="https://nuviodev.com/visiondentalis/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nuviodev.com/visiondentalis/">
+<meta property="og:title" content="Vision Dentalis — Stomatološka ordinacija · dr Magdalina Srdić">
+<meta property="og:description" content="Vision Dentalis — stomatološka ordinacija dr Magdalina Srdić — Ace Joksimovića 46B, 11030 Beograd. Ocena 5,0 na Google-u (52 recenzija). Zakazivanje: 064 562 9052.">
+<meta property="og:locale" content="sr_RS">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F5F1EA;
+    --paper-2:#ECE5D9;
+    --card:#FBF9F5;
+    --ink:#1C2826;
+    --ink-soft:#56625F;
+    --teal:#2F5D57;
+    --teal-deep:#22443F;
+    --gold:#B08D57;
+    --line:rgba(28,40,38,.13);
+    --radius:22px;
+    --serif:'Fraunces', Georgia, serif;
+    --sans:'Manrope', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{width:min(1160px, 100% - 48px);margin-inline:auto}
+  .eyebrow{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.08}
+  h2{font-size:clamp(34px,4.4vw,54px)}
+  h2 em, h1 em{font-style:italic;font-weight:300;color:var(--teal)}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:20;background:rgba(245,241,234,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+  header.scrolled{border-color:var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand-mark{width:38px;height:38px}
+  .brand-name{font-family:var(--serif);font-size:22px;line-height:1}
+  .brand-sub{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin-top:5px}
+  .nav-links{display:flex;gap:34px;list-style:none;font-size:15px}
+  .nav-links a{text-decoration:none;color:var(--ink-soft);transition:color .2s}
+  .nav-links a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .2s, background .2s, color .2s, border-color .2s;border:1px solid transparent;white-space:nowrap}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-dark{background:var(--ink);color:var(--paper)}
+  .btn-dark:hover{background:var(--teal-deep)}
+  .btn-ghost{border-color:var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--ink)}
+  .btn svg{width:17px;height:17px}
+  .nav .btn{padding:11px 20px}
+
+  /* ---------- notice ---------- */
+  .notice{background:var(--teal-deep);color:#EFE9DE;font-size:14.5px}
+  .notice .wrap{display:flex;gap:14px;align-items:center;justify-content:center;padding:11px 0;text-align:center;flex-wrap:wrap}
+  .notice strong{font-weight:600;color:#fff}
+  .notice .dot{width:6px;height:6px;border-radius:50%;background:var(--gold)}
+
+  /* ---------- hero ---------- */
+  .hero{padding:72px 0 96px}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center}
+  .status{display:inline-flex;align-items:center;gap:9px;font-size:14px;color:var(--ink-soft);padding:8px 15px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+  .status i{width:8px;height:8px;border-radius:50%;background:#9AA29F}
+  .status.open i{background:#3E9A6E;box-shadow:0 0 0 4px rgba(62,154,110,.16)}
+  .hero h1{font-size:clamp(46px,6.6vw,86px);margin:26px 0 26px}
+  .hero p.lead{font-size:19px;color:var(--ink-soft);max-width:520px}
+  .hero-ctas{display:flex;gap:12px;margin-top:38px;flex-wrap:wrap}
+  .hero-meta{display:flex;gap:36px;margin-top:52px;padding-top:28px;border-top:1px solid var(--line);flex-wrap:wrap}
+  .hero-meta div{font-size:14px;color:var(--ink-soft)}
+  .hero-meta b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;color:var(--ink);line-height:1.1;margin-bottom:2px}
+  .stars{color:var(--gold);letter-spacing:2px;font-size:15px}
+
+  .arch-card{position:relative;aspect-ratio:1/1.08;border-radius:240px 240px var(--radius) var(--radius);background:linear-gradient(170deg,var(--card),var(--paper-2));border:1px solid var(--line);overflow:hidden;display:grid;place-items:center}
+  .arch-card svg{width:82%;height:auto;overflow:visible}
+  #wire{fill:none;stroke:var(--teal);stroke-width:1.6;stroke-linecap:round}
+  .tooth{fill:var(--card);stroke:rgba(28,40,38,.28);stroke-width:1.1}
+  .bracket{fill:var(--gold)}
+  .arch-caption{position:absolute;left:28px;right:28px;bottom:26px;display:flex;justify-content:space-between;align-items:flex-end;font-size:13px;color:var(--ink-soft)}
+  .arch-caption span:first-child{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--ink)}
+
+  /* ---------- sections ---------- */
+  section{padding:110px 0}
+  .section-head{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;margin-bottom:64px}
+  .section-head p{color:var(--ink-soft);max-width:470px}
+  .section-head h2{margin-top:16px}
+
+  /* about */
+  .about{background:var(--card);border-block:1px solid var(--line)}
+  .values{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+  .value{padding:40px 36px 8px 0}
+  .value + .value{padding-left:36px;border-left:1px solid var(--line)}
+  .value .num{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:18px}
+  .value h3{font-size:28px;margin:14px 0 12px}
+  .value p{color:var(--ink-soft);font-size:16px}
+  .pull{margin-top:80px;display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:start;max-width:900px}
+  .pull .q{font-family:var(--serif);font-size:110px;line-height:.7;color:var(--gold)}
+  .pull blockquote{font-family:var(--serif);font-weight:300;font-size:clamp(23px,2.5vw,31px);line-height:1.38}
+  .pull cite{display:block;margin-top:20px;font-family:var(--sans);font-style:normal;font-size:14px;color:var(--ink-soft)}
+
+  /* services */
+  .services-list{list-style:none;border-top:1px solid var(--line)}
+  .service{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:32px;padding:34px 0;border-bottom:1px solid var(--line);align-items:baseline;transition:padding .35s}
+  .service:hover{padding-left:12px}
+  .service .idx{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:18px}
+  .service h3{font-size:clamp(24px,2.4vw,32px)}
+  .service p{color:var(--ink-soft);font-size:16px}
+
+  /* process */
+  .process{background:var(--teal-deep);color:#EFE9DE}
+  .process .eyebrow{color:#D6B98A}
+  .process h2 em{color:#D6B98A}
+  .process .section-head p{color:rgba(239,233,222,.72)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+  .step{padding:30px 26px 34px;border:1px solid rgba(239,233,222,.16);border-radius:var(--radius);position:relative}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:15px;color:#D6B98A}
+  .step h3{font-size:24px;margin:30px 0 10px}
+  .step p{font-size:15px;color:rgba(239,233,222,.72)}
+
+  /* reviews */
+  .rating-row{display:flex;align-items:center;gap:22px;margin-bottom:46px}
+  .rating-big{font-family:var(--serif);font-size:84px;line-height:1}
+  .rating-row .stars{font-size:20px}
+  .rating-row small{display:block;color:var(--ink-soft);font-size:14px;margin-top:4px}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .review{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+  .review p{font-family:var(--serif);font-size:20px;line-height:1.45;font-weight:300}
+  .review footer{font-size:14px;color:var(--ink-soft);display:flex;justify-content:space-between;align-items:center}
+  .review.wide{grid-column:span 2}
+  .reviews-link{margin-top:34px;display:inline-flex;gap:8px;font-size:15px;color:var(--teal);font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+
+  /* contact */
+  .contact{background:var(--card);border-top:1px solid var(--line)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  .info-block{padding:26px 0;border-bottom:1px solid var(--line)}
+  .info-block:first-child{border-top:1px solid var(--line)}
+  .info-block .eyebrow{display:block;margin-bottom:10px}
+  .info-block .big{font-family:var(--serif);font-size:30px;line-height:1.2;text-decoration:none}
+  .info-block p{color:var(--ink-soft);font-size:15.5px}
+  .hours{width:100%;border-collapse:collapse;font-size:16px}
+  .hours td{padding:7px 0}
+  .hours td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+  .hours tr.today td{color:var(--teal);font-weight:600}
+  .hours tr.closed td:last-child{color:var(--ink-soft)}
+  .map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:520px;height:100%;background:var(--paper-2)}
+  .map iframe{width:100%;height:100%;min-height:520px;border:0;filter:grayscale(.85) sepia(.12) contrast(.95)}
+  .contact-ctas{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+
+  footer.site{padding:44px 0 54px;font-size:14px;color:var(--ink-soft)}
+  footer.site .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  .badges{display:flex;gap:18px;flex-wrap:wrap}
+
+  .mobile-bar{display:none}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .9s ease, transform .9s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:960px){
+    .nav-links{display:none}
+    .hero{padding:44px 0 72px}
+    .hero-grid,.section-head,.contact-grid{grid-template-columns:1fr;gap:44px}
+    .arch-card{max-width:460px;width:100%;margin-inline:auto}
+    .values{grid-template-columns:1fr}
+    .value,.value + .value{padding:32px 0;border-left:0;border-bottom:1px solid var(--line)}
+    .service{grid-template-columns:1fr;gap:8px}
+    .steps{grid-template-columns:1fr 1fr}
+    .reviews{grid-template-columns:1fr}
+    .review.wide{grid-column:auto}
+    section{padding:80px 0}
+    .pull{grid-template-columns:1fr;gap:0}
+  }
+  @media (max-width:600px){
+    body{font-size:16px;padding-bottom:76px}
+    .wrap{width:calc(100% - 36px)}
+    .nav .btn{display:none}
+    .steps{grid-template-columns:1fr}
+    .hero-meta{gap:26px}
+    .mobile-bar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px;padding:8px;background:var(--ink);border-radius:999px;box-shadow:0 12px 30px rgba(28,40,38,.25)}
+    .mobile-bar a{flex:1;text-align:center;padding:13px 0;border-radius:999px;color:var(--paper);text-decoration:none;font-weight:600;font-size:15px}
+    .mobile-bar a:first-child{background:var(--teal)}
+    .map,.map iframe{min-height:360px}
+  }
+  .review.full{grid-column:1/-1}
+  .hours-note{color:var(--ink-soft);font-size:15.5px}
+  @media (max-width:960px){.review.full{grid-column:auto}}
+
+</style>
+</head>
+<body>
+
+
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Vision Dentalis, početak">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="19" fill="none" stroke="#1C2826" stroke-opacity=".2"/>
+        <path d="M9 15 Q20 36 31 15" fill="none" stroke="#2F5D57" stroke-width="1.6" stroke-linecap="round"/>
+        <rect x="11.2" y="18.4" width="3" height="3" rx=".8" fill="#B08D57"/>
+        <rect x="18.5" y="23.9" width="3" height="3" rx=".8" fill="#B08D57"/>
+        <rect x="25.8" y="18.4" width="3" height="3" rx=".8" fill="#B08D57"/>
+      </svg>
+      <span><span class="brand-name">Vision Dentalis</span><span class="brand-sub">Stomatološka ordinacija · dr Magdalina Srdić</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#ordinacija">Ordinacija</a></li>
+      <li><a href="#usluge">Usluge</a></li>
+      <li><a href="#utisci">Utisci</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <a class="btn btn-dark" href="tel:+381645629052">Zakažite pregled</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-top:64px">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="status" id="status"><i></i><span>Pogledajte radno vreme</span></span>
+        <h1>Čuvamo ono<br>što je <em>vaše</em>.</h1>
+        <p class="lead">Stomatološka ordinacija dr Magdaline Srdić. Pažljivo, strpljivo i sa ciljem da sačuvamo vaše zube, uz objašnjenje svakog koraka na jednostavan način.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-dark" href="tel:+381645629052"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> 064 562 9052</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=44.7555731,20.4214546" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Kako do nas</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>5,0</b><span class="stars">★★★★★</span><br>ocena na Google-u</div>
+          <div><b>52</b>recenzija pacijenata</div>
+          <div><b>Beograd</b>Ace Joksimovića 46B</div>
+        </div>
+      </div>
+
+      <div class="arch-card reveal" aria-hidden="true">
+        <svg viewBox="0 0 400 360" id="arch">
+          <g id="teeth"></g>
+          <path id="wire" d="M48 70 C 52 250, 150 318, 200 318 C 250 318, 348 250, 352 70"/>
+          <g id="brackets"></g>
+        </svg>
+        <div class="arch-caption"><span>Konzervativna stomatologija</span><span>dr Magdalina Srdić</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="ordinacija">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Ordinacija</span>
+          <h2>Toliko opušteno da <em>zaboravite</em> strah.</h2>
+        </div>
+        <p>U Vision Dentalisu verujemo da je najbolji zub onaj koji je sačuvan. Zato se trudimo da lečimo, a ne vadimo, i da svaki pacijent razume šta se radi i zašto.</p>
+      </div>
+      <div class="values"><div class="value reveal"><span class="num">i.</span><h3>Čuvamo zube</h3><p>Uvek tražimo rešenje koje čuva vaše postojeće zube, kad god je to moguće.</p></div><div class="value reveal"><span class="num">ii.</span><h3>Jasno objašnjenje</h3><p>Svaki korak vam objašnjavamo jednostavno, bez stručnog žargona.</p></div><div class="value reveal"><span class="num">iii.</span><h3>Dve smene</h3><p>Ponedeljak, sreda i petak prepodne, utorak i četvrtak popodne.</p></div></div>
+      <div class="pull reveal">
+        <span class="q">“</span>
+        <div>
+          <blockquote>Veoma je pažljiva, strpljiva i profesionalna, objašnjava sve što je potrebno na jednostavan način i trudi se da sačuva postojeće zube.</blockquote>
+          <cite>Jovana M. · Google recenzija</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="usluge">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Usluge</span>
+          <h2>Sve za zdrav <em>osmeh</em>, na jednom mestu.</h2>
+        </div>
+        <p>Od prvog pregleda do trajnog rezultata. Plan lečenja pravimo zajedno sa vama, uz jasne korake i jasne cene.</p>
+      </div>
+      <ul class="services-list"><li class="service reveal"><span class="idx">01</span><h3>Pregled i plan lečenja</h3><p>Detaljan pregled i jasan plan: šta je potrebno, kojim redom i koliko košta.</p></li><li class="service reveal"><span class="idx">02</span><h3>Lečenje i popravka zuba</h3><p>Estetske plombe i lečenje kanala, uz anesteziju koja čini da ne boli.</p></li><li class="service reveal"><span class="idx">03</span><h3>Higijena i prevencija</h3><p>Uklanjanje kamenca, poliranje i saveti za negu kod kuće.</p></li><li class="service reveal"><span class="idx">04</span><h3>Protetika</h3><p>Krunice, mostovi i proteze koje izgledaju prirodno i traju.</p></li><li class="service reveal"><span class="idx">05</span><h3>Estetska stomatologija</h3><p>Izbeljivanje i estetske korekcije za osmeh u kome uživate.</p></li><li class="service reveal"><span class="idx">06</span><h3>Vađenje zuba</h3><p>Pažljive i bezbolne ekstrakcije, uključujući umnjake.</p></li></ul>
+    </div>
+  </section>
+
+  <section class="process">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Kako izgleda poseta</span>
+          <h2>Četiri koraka, <em>bez</em> iznenađenja.</h2>
+        </div>
+        <p>Znate šta vas čeka u svakom trenutku, od prvog poziva do poslednje kontrole.</p>
+      </div>
+      <div class="steps"><div class="step reveal"><h3>Pregled</h3><p>Upoznajemo se, slušamo šta vas muči i radimo detaljan pregled.</p></div><div class="step reveal"><h3>Plan</h3><p>Dobijate jasan plan lečenja, redosled intervencija i cenu unapred.</p></div><div class="step reveal"><h3>Lečenje</h3><p>Intervencije bez žurbe i bez bola, uz objašnjenje svakog koraka.</p></div><div class="step reveal"><h3>Kontrole</h3><p>Redovne kontrole i prevencija, da problem ne bi došao ponovo.</p></div></div>
+    </div>
+  </section>
+
+  <section id="utisci">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Utisci pacijenata</span>
+          <h2>Ocena <em>5,0</em> od 52 pacijenta.</h2>
+        </div>
+        <div class="rating-row">
+          <span class="rating-big">5,0</span>
+          <div><span class="stars">★★★★★</span><small>52 recenzija na Google mapama</small></div>
+        </div>
+      </div>
+      <div class="reviews"><article class="review wide reveal"><p>“Iskrene preporuke i veliko hvala! Profesionalnost, posvećenost i izuzetno prijatan pristup ulivaju poverenje od prvog susreta. Pravo je zadovoljstvo biti pacijent ovakvog lekara!”</p><footer><span>Mateja R.</span><span>Google recenzija</span></footer></article><article class="review  reveal"><p>“Veoma prijatno iskustvo. Toliko me je opustila da sam skoro zaspala tokom intervencije.”</p><footer><span>Jovana M.</span><span>Google recenzija</span></footer></article><article class="review full reveal"><p>“Veoma profesionalan, ljubazan i pažljiv lekar koji uliva poverenje. Sve je objasnio strpljivo, sa puno razumevanja i posvećenosti.”</p><footer><span>Slavica S.</span><span>Google recenzija</span></footer></article></div>
+      <a class="reviews-link" href="https://www.google.com/maps/place/?q=place_id:ChIJv0YBJQ9xWkcR9uiJ0SXIOWM" target="_blank" rel="noopener">Pročitajte sve recenzije na Google-u →</a>
+    </div>
+  </section>
+
+  <section class="contact" id="kontakt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Kontakt i zakazivanje</span>
+          <h2>Zakažite <em>svoj</em> termin.</h2>
+        </div>
+        <p>Pozovite nas tokom radnog vremena i rado ćemo naći termin koji vam odgovara.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="info-block">
+            <span class="eyebrow">Telefon</span>
+            <a class="big" href="tel:+381645629052">064 562 9052</a>
+          </div>
+          <div class="info-block">
+            <span class="eyebrow">Adresa</span>
+            <div class="big">Ace Joksimovića 46B</div>
+            <p>11030 Beograd</p>
+          </div>
+          <div class="info-block">
+            <span class="eyebrow">Radno vreme</span>
+            <table class="hours" id="hours"><tr data-d="1"><td>Ponedeljak</td><td>09:00 – 15:00</td></tr><tr data-d="2"><td>Utorak</td><td>13:00 – 19:00</td></tr><tr data-d="3"><td>Sreda</td><td>09:00 – 15:00</td></tr><tr data-d="4"><td>Četvrtak</td><td>13:00 – 19:00</td></tr><tr data-d="5"><td>Petak</td><td>09:00 – 15:00</td></tr><tr data-d="6" class="closed"><td>Subota</td><td>Zatvoreno</td></tr><tr data-d="0" class="closed"><td>Nedelja</td><td>Zatvoreno</td></tr></table>
+          </div>
+          
+          <div class="contact-ctas"><a class="btn btn-dark" href="tel:+381645629052">Pozovite</a><a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=44.7555731,20.4214546" target="_blank" rel="noopener">Putanja</a></div>
+        </div>
+        <div class="map reveal">
+          <iframe title="Mapa: Ace Joksimovića 46B, Beograd" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=44.7555731,20.4214546&z=16&hl=sr&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Vision Dentalis — stomatološka ordinacija dr Magdalina Srdić · Ace Joksimovića 46B, Beograd</span>
+    <span class="badges"></span>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="Brzi kontakt">
+  <a href="tel:+381645629052">Pozovite</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=44.7555731,20.4214546" target="_blank" rel="noopener">Putanja</a>
+</nav>
+
+<script>
+(function(){
+  var HOURS={"1": [540, 900], "2": [780, 1140], "3": [540, 900], "4": [780, 1140], "5": [540, 900]}, BRACKETS=false, NOTICE_END=0;
+  var NS='http://www.w3.org/2000/svg';
+  var wire=document.getElementById('wire'), teeth=document.getElementById('teeth'), br=document.getElementById('brackets');
+  var L=wire.getTotalLength(), n=14;
+  for(var i=0;i<n;i++){
+    var t=(i+0.5)/n, p=wire.getPointAtLength(L*t), p2=wire.getPointAtLength(Math.min(L,L*t+1));
+    var ang=Math.atan2(p2.y-p.y,p2.x-p.x)*180/Math.PI, mid=Math.abs(t-0.5);
+    var w= mid<0.08?36: mid<0.22?34: 40, h= mid<0.08?42: mid<0.22?40: 38;
+    var g=document.createElementNS(NS,'g');
+    g.setAttribute('transform','translate('+p.x+','+p.y+') rotate('+ang+')');
+    var tooth=document.createElementNS(NS,'rect');
+    tooth.setAttribute('x',-w/2);tooth.setAttribute('y',-h/2+2);tooth.setAttribute('width',w);tooth.setAttribute('height',h);
+    tooth.setAttribute('rx',Math.min(w,h)/2.4);tooth.setAttribute('class','tooth');
+    g.appendChild(tooth);teeth.appendChild(g);
+    if(BRACKETS){
+      var b=document.createElementNS(NS,'rect');
+      b.setAttribute('x',-6);b.setAttribute('y',-6);b.setAttribute('width',12);b.setAttribute('height',12);b.setAttribute('rx',2.6);
+      b.setAttribute('class','bracket');
+      b.setAttribute('transform','translate('+p.x+','+p.y+') rotate('+ang+')');
+      b.style.opacity=0;b.style.transition='opacity .5s ease '+(0.9+i*0.07)+'s';
+      br.appendChild(b);
+    }
+  }
+  if(!BRACKETS){ wire.style.strokeOpacity=.35; wire.style.strokeDasharray='2 7'; }
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(BRACKETS && !reduce){
+    wire.style.strokeDasharray=L;wire.style.strokeDashoffset=L;
+    wire.getBoundingClientRect();
+    wire.style.transition='stroke-dashoffset 2.2s cubic-bezier(.6,.1,.2,1) .3s';
+    requestAnimationFrame(function(){wire.style.strokeDashoffset=0;});
+  }
+  if(!BRACKETS && !reduce){
+    [].forEach.call(teeth.children,function(g,i){g.style.opacity=0;g.style.transition='opacity .6s ease '+(0.2+i*0.06)+'s';});
+    teeth.getBoundingClientRect();
+  }
+  requestAnimationFrame(function(){
+    [].forEach.call(br.children,function(b){b.style.opacity=1;});
+    [].forEach.call(teeth.children,function(g){g.style.opacity=1;});
+  });
+
+  var parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Belgrade',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+  var o={};parts.forEach(function(p){o[p.type]=p.value;});
+  var d={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[o.weekday];
+  var now=parseInt(o.hour,10)%24*60+parseInt(o.minute,10);
+  function fmt(m){return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');}
+  var ACC=['nedelju','ponedeljak','utorak','sredu','četvrtak','petak','subotu'];
+  var st=document.getElementById('status');
+  if(HOURS){
+    var today=HOURS[d];
+    if(today && now>=today[0] && now<today[1]){
+      st.classList.add('open');st.lastElementChild.textContent='Otvoreno sada · do '+fmt(today[1]);
+    } else {
+      var msg='';
+      if(today && now<today[0]) msg='danas u '+fmt(today[0]);
+      else for(var k=1;k<=7;k++){var dd=(d+k)%7;if(HOURS[dd]){msg=(k===1?'sutra':'u '+ACC[dd])+' u '+fmt(HOURS[dd][0]);break;}}
+      st.lastElementChild.textContent='Trenutno zatvoreno · otvaramo '+msg;
+    }
+    var row=document.querySelector('#hours tr[data-d="'+d+'"]');if(row)row.classList.add('today');
+  }
+  var stamp=parseInt(o.year+o.month+o.day,10)*10000+parseInt(o.hour,10)*100+parseInt(o.minute,10);
+  var nt=document.getElementById('notice'); if(nt && stamp>=NOTICE_END) nt.parentNode.removeChild(nt);
+  document.getElementById('yr').textContent=o.year;
+
+  var hd=document.querySelector('header');
+  addEventListener('scroll',function(){hd.classList.toggle('scrolled',scrollY>10);},{passive:true});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+})();
+</script>
+</body>
+</html>
